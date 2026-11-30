@@ -1,0 +1,36 @@
+:root {
+    --primary-color: #0984e3;
+    --secondary-color: #00b894;
+    --background-color: #1a1d24;
+    --text-color: #e3e4e6;
+    --surface-color: rgba(255, 255, 255, 0.1);
+  }
+  
+  body {
+    background-color: var(--background-color);
+    background-image: 
+      radial-gradient(circle at 10% 10%, rgba(9, 132, 227, 0.05) 0%, transparent 50%),
+      radial-gradient(circle at 90% 90%, rgba(0, 184, 148, 0.05) 0%, transparent 50%);
+    background-size: 400px 400px;
+    color: var(--text-color);
+  }
+  
+  .app {
+    background: var(--surface-color);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: rgba(255,255,255,0.05);
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 4px;
+  }

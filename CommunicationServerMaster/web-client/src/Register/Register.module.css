@@ -1,0 +1,128 @@
+.form {
+    background: var(--surface-color);
+    backdrop-filter: blur(15px);
+    padding: 3rem 2.5rem;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.15);
+    max-width: 400px;
+    margin: 2rem auto;
+    animation: slideIn 0.6s ease-out forwards;
+  }
+  
+  .heading {
+    color: var(--text-color);
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    margin-bottom: 3rem;
+    letter-spacing: 0.05em; 
+  }
+
+  .label {
+    display: block;
+    color: var(--text-color);
+    margin-bottom: 0.8rem;
+    font-size: 0.9rem;
+    opacity: 0.9;
+    letter-spacing: 0.03em;
+  }
+
+  .inputGroup {
+    margin-bottom: 2rem; 
+  }
+  
+  .formControl {
+    color: var(--text-color);
+    border-bottom: 2px solid rgba(255,255,255,0.2);
+  }
+  
+  .formControl::placeholder {
+    color: rgba(255,255,255,0.5);
+  }
+
+  .message {
+    padding: 0.8rem;
+    margin: 0.5rem 0;
+    border-radius: 6px;
+    font-size: 0.9rem;
+  }
+  
+  .message.error {
+    background: rgba(214, 48, 49, 0.15);
+    border-left: 3px solid var(--error-color);
+  }
+  
+  .message.system {
+    background: rgba(255,255,255,0.05);
+  }
+
+  .messagesContainer {
+    margin-top: 2rem;
+    padding: 1rem;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.05);
+  }
+  .btnSuccess {
+    background: none;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    font-weight: 600;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    width: 100%;
+    margin-top: 2.5rem;
+  }
+  
+  .btnSuccess::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: var(--primary-color);
+    transition: all 0.4s ease;
+    z-index: -1;
+  }
+  
+  .btnSuccess:hover {
+    color: var(--text-color);
+    border-color: var(--secondary-color);
+  }
+  
+  .btnSuccess:hover::before {
+    left: 0;
+    background: var(--secondary-color);
+  }
+
+  .switchButton {
+    background: none;
+    border: none;
+    color: var(--primary-color);
+    margin-top: 1.5rem;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: opacity 0.3s ease;
+    width: 100%;
+    text-align: center;
+}
+
+.switchButton:hover {
+    opacity: 0.8;
+}
+
+  .formControl {
+    width: 100%;
+    padding: 1rem 0;
+    border: none;
+    border-bottom: 2px solid rgba(255,255,255,0.2);
+    background: transparent;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+  }
+  
+  @keyframes shine {
+    0% { left: -50%; }
+    100% { left: 150%; }
+  }
