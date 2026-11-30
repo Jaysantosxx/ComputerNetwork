@@ -251,3 +251,8 @@ docker-compose down
 # Parar os containers e apagar todo o banco de dados (reset completo)
 docker-compose down -v
 ```
+
+---
+<div align="center">
+  Desenvolvido com direitos autorais e boas práticas de engenharia de software por <a href="https://github.com/Jaysantosxx">Jaysantosxx</a>.
+</div>
